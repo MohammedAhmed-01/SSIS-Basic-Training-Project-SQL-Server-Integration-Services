@@ -50,25 +50,6 @@ How to configure connections and parameters
 How to execute and monitor ETL packages
 
 
-
-📁 Repository Structure
-.
-├── SSIS_Project/
-│   ├── .dtsx            # SSIS packages
-│   ├── .dtproj          # SSIS project file
-│   └── connections/     # Connection manager examples
-│
-├── SQL_Scripts/
-│   ├── create_tables.sql
-│   ├── insert_sample_data.sql
-│   └── destination_tables.sql
-│
-├── docs/
-│   └── Project_Overview.pdf
-│
-└── README.md
-
-
 🧩 Technologies Used
 
 
